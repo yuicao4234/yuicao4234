@@ -1,7 +1,7 @@
 ## Hello! I'm Yui.
 
-- 🎓 MS in Business Analytics @ UCLA Anderson | Class of 2027
-- 🎓 BA in Economics & Data Science @ NYU
+- 🎓 MS in Business Analytics @ UCLA Anderson | Graduating December 2027
+- 🎓 BA in Economics & Data Science @ NYU | Graduated December 2024
 - 📍 Los Angeles, CA
 - 🌏 English | Japanese | Mandarin
 
