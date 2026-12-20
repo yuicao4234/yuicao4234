@@ -8,6 +8,10 @@
 
 I'm passionate about using data, machine learning, and AI to solve real-world business problems, and I enjoy exploring projects at the intersection of technology, strategy, and my personal interests.
 
+
+## Most Recent Projects
+- [AI-enhanced E-Commerce SEO Optimizer](https://github.com/yuicao4234/bottobuy-vibathon-msba) *(In Progress)*
+
 <!--
 **yuicao4234/yuicao4234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
