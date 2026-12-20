@@ -1,9 +1,12 @@
 ## Hello! I'm Yui.
 
-- 🎓 MS in Business Analytics @ UCLA Anderson | Graduating December 2027
-- 🎓 BA in Economics & Data Science @ NYU | Graduated December 2024
-- 📍 Los Angeles, CA
-- 🌏 English | Japanese | Mandarin
+🎓 MS in Business Analytics @ UCLA Anderson | Graduating December 2027<br>
+🎓 BA in Economics & Data Science @ NYU | Graduated December 2024<br>
+📍 Los Angeles, CA<br>
+💻 Python, SQL, Java, R
+🌏 English | Japanese | Mandarin<br>
+
+I'm passionate about using data, machine learning, and AI to solve real-world business problems, and I enjoy exploring projects at the intersection of technology, strategy, and my personal interests.
 
 <!--
 **yuicao4234/yuicao4234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
