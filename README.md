@@ -1,4 +1,9 @@
-## Hi there 👋
+## Hello! I'm Yui.
+
+- 🎓 MS in Business Analytics @ UCLA Anderson | Class of 2027
+- 🎓 BA in Economics & Data Science @ NYU
+- 📍 Los Angeles, CA
+- 🌏 English | Japanese | Mandarin
 
 <!--
 **yuicao4234/yuicao4234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
