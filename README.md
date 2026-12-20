@@ -3,7 +3,7 @@
 🎓 MS in Business Analytics @ UCLA Anderson | Graduating December 2027<br>
 🎓 BA in Economics & Data Science @ NYU | Graduated December 2024<br>
 📍 Los Angeles, CA<br>
-💻 Python, SQL, Java, R
+💻 Python, SQL, Java, R<br>
 🌏 English | Japanese | Mandarin<br>
 
 I'm passionate about using data, machine learning, and AI to solve real-world business problems, and I enjoy exploring projects at the intersection of technology, strategy, and my personal interests.
