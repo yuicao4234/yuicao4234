@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+- **Education:**
+  - Master's of Science in Business Analytics student at UCLA Anderson
+  - Bachelor's of Arts in Economics and Data Science at NYU
+- **Base:** LA
+- **LinkedIn:** [linkedin.com/in/yui-cao](https://www.linkedin.com/in/yui-cao/)
+
 <!--
 **yuicao4234/yuicao4234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
